@@ -3,9 +3,9 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="Marcos Carbajo Echalecu - Software Engineer especializado en IA, automatización y desarrollo de aplicaciones escalables." />
+    <meta name="description" content="Marcos Carbajo Echalecu - AI Engineer especializado en LangChain, RAG, agentes de IA y automatización de procesos." />
     <meta name="theme-color" content="#090c1a" />
-    <title>Marcos Carbajo Echalecu – Software Engineer</title>
+    <title>Marcos Carbajo Echalecu – AI Engineer</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700&display=swap" rel="stylesheet" />
@@ -96,105 +96,135 @@
       </section>
 
       <!-- PROYECTOS -->
-      <section class="projects" id="portfolio" aria-labelledby="projects-heading">
-        <h2 class="section-title" id="projects-heading">Proyectos</h2>
-        <div class="projects-grid">
+<section class="projects" id="portfolio" aria-labelledby="projects-heading">
+  <h2 class="section-title" id="projects-heading">Proyectos</h2>
+  <div class="projects-grid">
 
-          <!-- PROYECTO 1 -->
-          <a href="https://github.com/MarcosCarbajoEchalecu/Rag-oposiciones-policia" target="_blank" rel="noopener noreferrer" style="text-decoration:none;color:inherit;display:block;">
-<article class="project-card">
-  <div class="project-top">
-    <h3 class="project-name accent">
-      RAG para Preparación de Oposiciones
-      <svg class="ext-link-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-        <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14 21 3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
-      </svg>
-    </h3>
-    <p class="project-desc">
-      Un opositor a la Policía Nacional llevaba meses consultando sus dudas directamente a ChatGPT, pero el modelo fallaba con frecuencia: respuestas incorrectas, validaciones de test erróneas y alucinaciones que generaban más confusión que claridad. Necesitaba algo más fiable.
-      Diseñé e implementé un sistema <strong class="accent">RAG</strong> extremo a extremo en <strong class="accent">n8n</strong> que procesa consultas en texto, audio o imagen de forma automática. El núcleo del sistema es una arquitectura de recuperación semántica en <strong class="accent-teal">Supabase</strong>, con indexación personalizada en <strong class="accent-teal">JavaScript</strong> que eliminó las alucinaciones del modelo y los fallos en la validación de tests — llevando la precisión del sistema del <strong class="accent"><span data-count="70" data-suffix="%">70%</span> al <span data-count="94" data-from="70" data-suffix="%">94%</span></strong>.
-      La interfaz de usuario corre sobre la <strong class="accent-teal">API de Telegram</strong>, ofreciendo acceso en tiempo real desde cualquier dispositivo. El despliegue completo está orquestado en <strong class="accent">Dockploy</strong>, con el servidor configurado para garantizar disponibilidad y scalability en producción.
-    </p>
-  </div>
-  <footer class="project-media">
-    <span class="project-badge badge-accent">n8n</span>
-    <span class="project-badge badge-info">Supabase</span>
-    <span class="project-badge badge-secondary">JavaScript</span>
-    <span class="project-badge badge-secondary">Telegram API</span>
-  </footer>
-</article>
-</a>
-
-         <a href="https://github.com/MarcosCarbajoEchalecu/n8n-multi-agent-legal-system" target="_blank" rel="noopener noreferrer" style="text-decoration:none;color:inherit;display:block;">
-<article class="project-card">
-  <div class="project-top">
-    <h3 class="project-name accent">
-      Municipal AI Legal Framework (ALUP)
-      <svg class="ext-link-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-        <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14 21 3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
-      </svg>
-    </h3>
-    <p class="project-desc">
-      Una inspectora de sanidad pública del Ayuntamiento de Madrid tardaba horas en elaborar informes de alegaciones y evaluar qué legislación aplicar en cada expediente sancionador. Construí un sistema multi-agente en <strong class="accent">n8n</strong> con <strong class="accent">agentes de IA</strong> que automatiza ese proceso de principio a fin. El sistema recibe la consulta —texto o PDF con el expediente, procesado vía <strong class="accent-teal">Google Drive</strong>— la clasifica automáticamente por materia (alimentación, animales, venta ambulante, competencias municipales...) y la deriva al agente especializado correspondiente. Cada agente tiene en memoria su propio corpus legal: reglamentos CE, leyes autonómicas, decretos y ordenanzas del Ayuntamiento de Madrid. El resultado es un informe estructurado con la normativa aplicable, el análisis del caso y los criterios de sanción, generado en segundos. El desarrollo tardó tres meses: la complejidad estaba en orquestar 5 agentes especializados con bases de conocimiento distintas, gestionar la memoria contextual entre turnos con <strong class="accent-teal">Redis</strong>, integrar los modelos de lenguaje mediante <strong class="accent">OpenAI</strong> y <strong class="accent">OpenRouter</strong>, coordinar la gestión documental con <strong class="accent-teal">Airtable</strong> y conseguir que las respuestas tuvieran la precisión jurídica que el trabajo en <strong class="accent">derecho administrativo</strong> y <strong class="accent">sector público</strong> requería.
-    </p>
-  </div>
-  <footer class="project-media">
-    <span class="project-badge badge-accent">n8n</span>
-    <span class="project-badge badge-info">Agentes de IA</span>
-    <span class="project-badge badge-secondary">OpenAI · OpenRouter</span>
-    <span class="project-badge badge-secondary">Redis</span>
-    <span class="project-badge badge-secondary">Google Drive</span>
-    <span class="project-badge badge-secondary">Airtable</span>
-  </footer>
-</article>
-</a>
-
-          <a href="https://github.com/MarcosCarbajoEchalecu/local-ai-image-pipeline" target="_blank" rel="noopener noreferrer" style="text-decoration:none;color:inherit;display:block;">
-<article class="project-card">
-  <div class="project-top">
-    <h3 class="project-name accent">
-      Entorno de IA Local de Alto Rendimiento
-      <svg class="ext-link-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-        <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14 21 3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
-      </svg>
-    </h3>
-    <p class="project-desc">
-      Un creador de contenido de motor en Instagram perdía días generando imágenes fotorrealistas de motos y modelos, con pérdida de identidad facial, deformaciones en los vehículos y falta de control sobre poses y vestuario. Las herramientas generativas en la nube no ofrecían la precisión necesaria para mantener coherencia visual entre publicaciones.
-      Configuré un entorno local de alto rendimiento (<strong class="accent">RTX 5090</strong>) y desarrollé dos sistemas de composición modular en <strong class="accent">ComfyUI</strong> y <strong class="accent">Stable Diffusion</strong> que automatizan la producción visual de principio a fin. La arquitectura desacopla las variables críticas del pipeline: <strong class="accent-teal">ControlNet</strong> fija la pose exacta del piloto o la orientación del vehículo, <strong class="accent-teal">IP-Adapter</strong> mantiene la consistencia del vestuario técnico, y un sistema combinado de <strong class="accent">Face-Swap</strong> y <strong class="accent">LoRAs</strong> inyecta la identidad facial de forma idéntica en cada publicación.
-      Para el entrenamiento de los modelos específicos, automaticé por completo el etiquetado del dataset con <strong class="accent-teal">Florence-2</strong>. Resultado: generación automatizada de contenido visual secuencial con consistencia facial garantizada del <strong class="accent"><span data-count="100" data-suffix="%">100%</span></strong>.
-    </p>
-  </div>
-  <footer class="project-media">
-    <span class="project-badge badge-accent">ComfyUI</span>
-    <span class="project-badge badge-accent">Stable Diffusion</span>
-    <span class="project-badge badge-info">ControlNet</span>
-    <span class="project-badge badge-info">IP-Adapter</span>
-    <span class="project-badge badge-secondary">Florence-2</span>
-    <span class="project-badge badge-secondary">LoRAs · Face-Swap</span>
-  </footer>
-</article>
-</a>
-
-          <!-- PROYECTO 4 - Sin repo -->
-          <article class="project-card">
-            <div class="project-top">
-              <h3 class="project-name accent">IA Sostenible: Premio Dream Big</h3>
-              <p class="project-desc">
-                Ante la necesidad de desarrollar soluciones tecnológicas viables y sostenibles para la transición energética, diseñé la solución arquitectónica y el modelo de <strong class="accent">Inteligencia Artificial</strong> para un proyecto de emprendimiento enfocado en la gestión eficiente de <strong class="accent-teal">energía piezoeléctrica</strong>.
-                El sistema funciona mediante un modelo de IA que optimiza en tiempo real la captura, almacenamiento y distribución de la energía generada por elementos piezoeléctricos. La complejidad del desarrollo radicaba en equilibrar la viabilidad económica del modelo con un <strong class="accent">algoritmo de alta eficiencia</strong> capaz de predecir picos de generación y consumo bajo criterios estrictos de <strong class="accent-teal">sostenibilidad</strong> e impacto ambiental.
-                El proyecto fue presentado ante un jurado institucional, donde fue galardonado con el <strong class="accent">3.er Premio Dream Big</strong> de UEmprende, siendo reconocido explícitamente por su alto impacto en sostenibilidad y su sólida viabilidad financiera.
-              </p>
-            </div>
-            <footer class="project-media">
-              <span class="project-badge badge-accent">Arquitectura IA</span>
-              <span class="project-badge badge-info">Energía Piezoeléctrica</span>
-              <span class="project-badge badge-secondary">Optimización en Tiempo Real</span>
-              <span class="project-badge badge-secondary">UEmprende · 3er Premio</span>
-            </footer>
-          </article>
-
+    <!-- PROYECTO 1 — ALUP (el más técnico e impactante) -->
+    <a href="https://github.com/MarcosCarbajoEchalecu/n8n-multi-agent-legal-system" target="_blank" rel="noopener noreferrer" style="text-decoration:none;color:inherit;display:block;">
+      <article class="project-card">
+        <div class="project-top">
+          <h3 class="project-name accent">
+            Municipal AI Legal Framework (ALUP)
+            <svg class="ext-link-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14 21 3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </h3>
+          <p class="project-desc">
+            Una inspectora de sanidad pública del Ayuntamiento de Madrid tardaba horas en elaborar informes de alegaciones y evaluar qué legislación aplicar en cada expediente sancionador. Construí un sistema multi-agente en <strong class="accent">n8n</strong> con <strong class="accent">agentes de IA</strong> que automatiza ese proceso de principio a fin. El sistema recibe la consulta —texto o PDF con el expediente, procesado vía <strong class="accent-teal">Google Drive</strong>— la clasifica automáticamente por materia (alimentación, animales, venta ambulante, competencias municipales...) y la deriva al agente especializado correspondiente. Cada agente tiene en memoria su propio corpus legal: reglamentos CE, leyes autonómicas, decretos y ordenanzas del Ayuntamiento de Madrid. El resultado es un informe estructurado con la normativa aplicable, el análisis del caso y los criterios de sanción, generado en segundos. El desarrollo tardó tres meses: la complejidad estaba en orquestar 5 agentes especializados con bases de conocimiento distintas, gestionar la memoria contextual entre turnos con <strong class="accent-teal">Redis</strong>, integrar los modelos de lenguaje mediante <strong class="accent">OpenAI</strong> y <strong class="accent">OpenRouter</strong>, coordinar la gestión documental con <strong class="accent-teal">Airtable</strong> y conseguir que las respuestas tuvieran la precisión jurídica que el trabajo en <strong class="accent">derecho administrativo</strong> y <strong class="accent">sector público</strong> requería.
+          </p>
         </div>
-      </section>
+        <footer class="project-media">
+          <span class="project-badge badge-accent">n8n</span>
+          <span class="project-badge badge-info">Agentes de IA</span>
+          <span class="project-badge badge-secondary">OpenAI · OpenRouter</span>
+          <span class="project-badge badge-secondary">Redis</span>
+          <span class="project-badge badge-secondary">Google Drive</span>
+          <span class="project-badge badge-secondary">Airtable</span>
+        </footer>
+      </article>
+    </a>
+
+    <!-- PROYECTO 2 — Instalador de Audio (LangChain — el más reciente y completo) -->
+    <a href="https://github.com/MarcosCarbajoEchalecu" target="_blank" rel="noopener noreferrer" style="text-decoration:none;color:inherit;display:block;">
+      <article class="project-card">
+        <div class="project-top">
+          <h3 class="project-name accent">
+            Asistente Virtual RAG — Instalador de Audio
+            <svg class="ext-link-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14 21 3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </h3>
+          <p class="project-desc">
+            Un instalador de audio y accesorios para vehículos en Madrid necesitaba presencia web profesional y un sistema que respondiera automáticamente las consultas de precios de sus clientes 24/7, sin estar pendiente del móvil mientras trabajaba.
+            Diseñé y desarrollé una solución completa: web en <strong class="accent">React 18</strong> con <strong class="accent">Tailwind CSS</strong> y un asistente de IA embebido que responde preguntas sobre servicios y precios usando <strong class="accent">LangChain</strong> con <strong class="accent-teal">ChromaDB</strong> como base de datos vectorial y <strong class="accent-teal">embeddings multilingües HuggingFace</strong> para búsqueda semántica.
+            El backend corre en <strong class="accent">FastAPI</strong> conectado a <strong class="accent">Claude</strong> vía OpenRouter API, con despliegue <strong class="accent-teal">CI/CD</strong> automático — frontend en <strong class="accent">Netlify</strong>, backend en <strong class="accent">Railway</strong> con Uvicorn en producción. El asistente responde exclusivamente basándose en la base de conocimiento del negocio, sin alucinaciones ni respuestas genéricas.
+          </p>
+        </div>
+        <footer class="project-media">
+          <span class="project-badge badge-accent">LangChain</span>
+          <span class="project-badge badge-accent">FastAPI</span>
+          <span class="project-badge badge-info">ChromaDB</span>
+          <span class="project-badge badge-info">HuggingFace</span>
+          <span class="project-badge badge-secondary">React 18</span>
+          <span class="project-badge badge-secondary">OpenRouter</span>
+          <span class="project-badge badge-secondary">Netlify · Railway</span>
+        </footer>
+      </article>
+    </a>
+
+    <!-- PROYECTO 3 — RAG Oposiciones -->
+    <a href="https://github.com/MarcosCarbajoEchalecu/Rag-oposiciones-policia" target="_blank" rel="noopener noreferrer" style="text-decoration:none;color:inherit;display:block;">
+      <article class="project-card">
+        <div class="project-top">
+          <h3 class="project-name accent">
+            RAG para Preparación de Oposiciones
+            <svg class="ext-link-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14 21 3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </h3>
+          <p class="project-desc">
+            Un opositor a la Policía Nacional llevaba meses consultando sus dudas directamente a ChatGPT, pero el modelo fallaba con frecuencia: respuestas incorrectas, validaciones de test erróneas y alucinaciones que generaban más confusión que claridad. Necesitaba algo más fiable.
+            Diseñé e implementé un sistema <strong class="accent">RAG</strong> extremo a extremo en <strong class="accent">n8n</strong> que procesa consultas en texto, audio o imagen de forma automática. El núcleo del sistema es una arquitectura de recuperación semántica en <strong class="accent-teal">Supabase</strong>, con indexación personalizada en <strong class="accent-teal">JavaScript</strong> que eliminó las alucinaciones del modelo y los fallos en la validación de tests — llevando la precisión del sistema del <strong class="accent"><span data-count="70" data-suffix="%">70%</span> al <span data-count="94" data-from="70" data-suffix="%">94%</span></strong>.
+            La interfaz de usuario corre sobre la <strong class="accent-teal">API de Telegram</strong>, ofreciendo acceso en tiempo real desde cualquier dispositivo. El despliegue completo está orquestado en <strong class="accent">Dockploy</strong>, con el servidor configurado para garantizar disponibilidad y scalability en producción.
+          </p>
+        </div>
+        <footer class="project-media">
+          <span class="project-badge badge-accent">n8n</span>
+          <span class="project-badge badge-info">Supabase</span>
+          <span class="project-badge badge-secondary">JavaScript</span>
+          <span class="project-badge badge-secondary">Telegram API</span>
+        </footer>
+      </article>
+    </a>
+
+    <!-- PROYECTO 4 — IA Local -->
+    <a href="https://github.com/MarcosCarbajoEchalecu/local-ai-image-pipeline" target="_blank" rel="noopener noreferrer" style="text-decoration:none;color:inherit;display:block;">
+      <article class="project-card">
+        <div class="project-top">
+          <h3 class="project-name accent">
+            Entorno de IA Local de Alto Rendimiento
+            <svg class="ext-link-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14 21 3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </h3>
+          <p class="project-desc">
+            Un creador de contenido de motor en Instagram perdía días generando imágenes fotorrealistas de motos y modelos, con pérdida de identidad facial, deformaciones en los vehículos y falta de control sobre poses y vestuario. Las herramientas generativas en la nube no ofrecían la precisión necesaria para mantener coherencia visual entre publicaciones.
+            Configuré un entorno local de alto rendimiento (<strong class="accent">RTX 5090</strong>) y desarrollé dos sistemas de composición modular en <strong class="accent">ComfyUI</strong> y <strong class="accent">Stable Diffusion</strong> que automatizan la producción visual de principio a fin. La arquitectura desacopla las variables críticas del pipeline: <strong class="accent-teal">ControlNet</strong> fija la pose exacta del piloto o la orientación del vehículo, <strong class="accent-teal">IP-Adapter</strong> mantiene la consistencia del vestuario técnico, y un sistema combinado de <strong class="accent">Face-Swap</strong> y <strong class="accent">LoRAs</strong> inyecta la identidad facial de forma idéntica en cada publicación.
+            Para el entrenamiento de los modelos específicos, automaticé por completo el etiquetado del dataset con <strong class="accent-teal">Florence-2</strong>. Resultado: generación automatizada de contenido visual secuencial con consistencia facial garantizada del <strong class="accent"><span data-count="100" data-suffix="%">100%</span></strong>.
+          </p>
+        </div>
+        <footer class="project-media">
+          <span class="project-badge badge-accent">ComfyUI</span>
+          <span class="project-badge badge-accent">Stable Diffusion</span>
+          <span class="project-badge badge-info">ControlNet</span>
+          <span class="project-badge badge-info">IP-Adapter</span>
+          <span class="project-badge badge-secondary">Florence-2</span>
+          <span class="project-badge badge-secondary">LoRAs · Face-Swap</span>
+        </footer>
+      </article>
+    </a>
+
+    <!-- PROYECTO 5 — IA Sostenible (último) -->
+    <article class="project-card">
+      <div class="project-top">
+        <h3 class="project-name accent">IA Sostenible: Premio Dream Big</h3>
+        <p class="project-desc">
+          Ante la necesidad de desarrollar soluciones tecnológicas viables y sostenibles para la transición energética, diseñé la solución arquitectónica y el modelo de <strong class="accent">Inteligencia Artificial</strong> para un proyecto de emprendimiento enfocado en la gestión eficiente de <strong class="accent-teal">energía piezoeléctrica</strong>.
+          El sistema funciona mediante un modelo de IA que optimiza en tiempo real la captura, almacenamiento y distribución de la energía generada por elementos piezoeléctricos. La complejidad del desarrollo radicaba en equilibrar la viabilidad económica del modelo con un <strong class="accent">algoritmo de alta eficiencia</strong> capaz de predecir picos de generación y consumo bajo criterios estrictos de <strong class="accent-teal">sostenibilidad</strong> e impacto ambiental.
+          El proyecto fue presentado ante un jurado institucional, donde fue galardonado con el <strong class="accent">3.er Premio Dream Big</strong> de UEmprende, siendo reconocido explícitamente por su alto impacto en sostenibilidad y su sólida viabilidad financiera.
+        </p>
+      </div>
+      <footer class="project-media">
+        <span class="project-badge badge-accent">Arquitectura IA</span>
+        <span class="project-badge badge-info">Energía Piezoeléctrica</span>
+        <span class="project-badge badge-secondary">Optimización en Tiempo Real</span>
+        <span class="project-badge badge-secondary">UEmprende · 3er Premio</span>
+      </footer>
+    </article>
+
+  </div>
+</section>
 
       <!-- STACK -->
       <section class="stack" id="stack" aria-labelledby="stack-heading">
