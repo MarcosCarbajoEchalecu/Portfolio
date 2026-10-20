@@ -961,3 +961,7 @@ box-shadow:
 @keyframes spin-border {
   to { --angle: 360deg; }
 }
+
+.exp-card + .exp-card {
+  margin-top: var(--space-lg);
+}
