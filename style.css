@@ -188,6 +188,45 @@ main > section,
   outline-offset: 2px;
 }
 
+.lang-switch {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+  margin-left: 0.5rem;
+  flex-shrink: 0;
+}
+
+.lang-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 3px;
+  border-radius: 4px;
+  line-height: 0;
+  opacity: 0.4;
+  outline: 2px solid transparent;
+  outline-offset: 1px;
+}
+
+.lang-btn svg {
+  height: 14px;
+  width: auto;
+  border-radius: 2px;
+}
+
+.lang-btn[aria-pressed="true"] {
+  opacity: 1;
+  outline-color: var(--custom-accent);
+}
+
+.lang-btn:hover { opacity: 0.75; }
+.lang-btn[aria-pressed="true"]:hover { opacity: 1; }
+
+.lang-btn:focus-visible {
+  outline-color: var(--custom-accent);
+  opacity: 1;
+}
+
 /* ═══════════════════════════════════════════════════════════════
    SECTION TITLES
    ═══════════════════════════════════════════════════════════════ */
@@ -849,12 +888,19 @@ box-shadow:
   .hero-name  { font-size: var(--text-3xl); }
   .hero-title { font-size: var(--text-xl);  }
 
-  .nav-links { gap: 0; }
+  .nav-inner { gap: 0.25rem; padding-inline: 0.85rem; }
+  .nav-links { gap: 0; min-width: 0; }
 
   .nav-link {
-    padding-inline: var(--space-sm);
-    font-size: var(--text-xs);
+    padding-inline: 0.16rem;
+    font-size: 0.7rem;
+    letter-spacing: -0.02em;
+    white-space: nowrap;
   }
+
+  .lang-switch { margin-left: 0.12rem; gap: 1px; }
+  .lang-btn { padding: 2px; }
+  .lang-btn svg { height: 11px; width: auto; }
 
   .stack-icon {
     width: 46px;
