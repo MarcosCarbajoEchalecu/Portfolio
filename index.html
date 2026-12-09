@@ -135,7 +135,7 @@
   <div class="projects-grid">
 
     <!-- PROYECTO 1 — ALUP (el más técnico e impactante) -->
-    <a href="https://github.com/MarcosCarbajoEchalecu/n8n-multi-agent-legal-system" class="project-link" target="_blank" rel="noopener noreferrer">
+    <a href="https://github.com/MarcosCarbajoEchalecu/n8n-multi-agent-legal-system" target="_blank" rel="noopener noreferrer" style="text-decoration:none;color:inherit;display:block;">
       <article class="project-card">
         <div class="project-top">
           <h3 class="project-name accent">
@@ -160,7 +160,7 @@
     </a>
 
     <!-- PROYECTO 2 — Instalador de Audio (LangChain — el más reciente y completo) -->
-    <a href="https://github.com/MarcosCarbajoEchalecu/car-installer-ai-web" class="project-link" target="_blank" rel="noopener noreferrer">
+    <a href="https://github.com/MarcosCarbajoEchalecu/car-installer-ai-web" target="_blank" rel="noopener noreferrer" style="text-decoration:none;color:inherit;display:block;">
       <article class="project-card">
         <div class="project-top">
           <h3 class="project-name accent">
@@ -188,7 +188,7 @@
     </a>
 
     <!-- PROYECTO 3 — Generador de exámenes -->
-    <a href="https://github.com/MarcosCarbajoEchalecu/proxus-exam-generator" class="project-link" target="_blank" rel="noopener noreferrer">
+    <a href="https://github.com/MarcosCarbajoEchalecu/proxus-exam-generator" target="_blank" rel="noopener noreferrer" style="text-decoration:none;color:inherit;display:block;">
       <article class="project-card">
         <div class="project-top">
           <h3 class="project-name accent">
@@ -215,7 +215,7 @@
     </a>
 
     <!-- PROYECTO 4 — RAG Oposiciones -->
-    <a href="https://github.com/MarcosCarbajoEchalecu/Rag-oposiciones-policia" class="project-link" target="_blank" rel="noopener noreferrer">
+    <a href="https://github.com/MarcosCarbajoEchalecu/Rag-oposiciones-policia" target="_blank" rel="noopener noreferrer" style="text-decoration:none;color:inherit;display:block;">
       <article class="project-card">
         <div class="project-top">
           <h3 class="project-name accent">
@@ -240,7 +240,7 @@
     </a>
 
     <!-- PROYECTO 5 — IA Local -->
-    <a href="https://github.com/MarcosCarbajoEchalecu/local-ai-image-pipeline" class="project-link" target="_blank" rel="noopener noreferrer">
+    <a href="https://github.com/MarcosCarbajoEchalecu/local-ai-image-pipeline" target="_blank" rel="noopener noreferrer" style="text-decoration:none;color:inherit;display:block;">
       <article class="project-card">
         <div class="project-top">
           <h3 class="project-name accent">
@@ -495,20 +495,6 @@
       applyLang(initialLang(), false);
     </script>
 
-    <script>
-      (function () {
-        var links = Array.prototype.slice.call(document.querySelectorAll('.nav-link'));
-        var items = links.map(function (a) { return { a: a, s: document.querySelector(a.getAttribute('href')) }; }).filter(function (x) { return x.s; });
-        function spy() {
-          var y = window.scrollY + 120, cur = null;
-          items.forEach(function (x) { if (x.s.offsetTop <= y && (!cur || x.s.offsetTop > cur.s.offsetTop)) cur = x; });
-          links.forEach(function (a) { a.classList.toggle('active', !!cur && cur.a === a); });
-        }
-        window.addEventListener('scroll', spy, { passive: true });
-        window.addEventListener('resize', spy);
-        spy();
-      })();
-    </script>
 
   </body>
 </html>
