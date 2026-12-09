@@ -907,11 +907,12 @@ box-shadow:
   .hero-title { font-size: var(--text-xl);  }
 
   .nav-inner { gap: 0.25rem; padding-inline: 0.85rem; }
+  .nav-logo, .logo-mark { width: 32px; height: 32px; }
   .nav-links { gap: 0; min-width: 0; }
 
   .nav-link {
-    padding-inline: 0.16rem;
-    font-size: 0.7rem;
+    padding-inline: 0.25rem;
+    font-size: 0.75rem;
     letter-spacing: -0.02em;
     white-space: nowrap;
   }
@@ -952,8 +953,6 @@ box-shadow:
   opacity: 1 !important;
   transform: translateY(0) !important;
 }
-
-@media (max-width: 860px) { .stack { padding-top: 3rem; padding-bottom: 3rem; } }
 
 /* ═══════════════════════════════════════════════════════════════
    STACK TOOLTIP
@@ -1026,8 +1025,4 @@ box-shadow:
 
 @keyframes spin-border {
   to { --angle: 360deg; }
-}
-
-.exp-card + .exp-card {
-  margin-top: var(--space-lg);
 }
