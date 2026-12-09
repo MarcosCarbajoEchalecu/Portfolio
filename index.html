@@ -16,9 +16,9 @@
     <header class="site-header">
       <nav class="nav-inner" data-i18n-aria="aria.nav" aria-label="Navegación principal">
         <a href="#" class="nav-logo" data-i18n-aria="aria.home" aria-label="Ir al inicio">
-          <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <rect width="32" height="32" rx="6" fill="var(--custom-accent)" />
-            <text x="50%" y="54%" dominant-baseline="middle" text-anchor="middle" font-family="'Satoshi', sans-serif" font-weight="700" font-size="30" fill="#090c1a">M</text>
+          <svg class="logo-mark" width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+            <rect class="logo-box" x="1" y="1" width="34" height="34" rx="10" />
+            <path class="logo-m" d="M10.5 25.5V11.5L18 20.5L25.5 11.5V25.5" />
           </svg>
         </a>
         <ul class="nav-links" role="list">
@@ -135,7 +135,7 @@
   <div class="projects-grid">
 
     <!-- PROYECTO 1 — ALUP (el más técnico e impactante) -->
-    <a href="https://github.com/MarcosCarbajoEchalecu/n8n-multi-agent-legal-system" target="_blank" rel="noopener noreferrer" style="text-decoration:none;color:inherit;display:block;">
+    <a href="https://github.com/MarcosCarbajoEchalecu/n8n-multi-agent-legal-system" class="project-link" target="_blank" rel="noopener noreferrer">
       <article class="project-card">
         <div class="project-top">
           <h3 class="project-name accent">
@@ -160,7 +160,7 @@
     </a>
 
     <!-- PROYECTO 2 — Instalador de Audio (LangChain — el más reciente y completo) -->
-    <a href="https://github.com/MarcosCarbajoEchalecu/car-installer-ai-web" target="_blank" rel="noopener noreferrer" style="text-decoration:none;color:inherit;display:block;">
+    <a href="https://github.com/MarcosCarbajoEchalecu/car-installer-ai-web" class="project-link" target="_blank" rel="noopener noreferrer">
       <article class="project-card">
         <div class="project-top">
           <h3 class="project-name accent">
@@ -188,7 +188,7 @@
     </a>
 
     <!-- PROYECTO 3 — Generador de exámenes -->
-    <a href="https://github.com/MarcosCarbajoEchalecu/proxus-exam-generator" target="_blank" rel="noopener noreferrer" style="text-decoration:none;color:inherit;display:block;">
+    <a href="https://github.com/MarcosCarbajoEchalecu/proxus-exam-generator" class="project-link" target="_blank" rel="noopener noreferrer">
       <article class="project-card">
         <div class="project-top">
           <h3 class="project-name accent">
@@ -215,7 +215,7 @@
     </a>
 
     <!-- PROYECTO 4 — RAG Oposiciones -->
-    <a href="https://github.com/MarcosCarbajoEchalecu/Rag-oposiciones-policia" target="_blank" rel="noopener noreferrer" style="text-decoration:none;color:inherit;display:block;">
+    <a href="https://github.com/MarcosCarbajoEchalecu/Rag-oposiciones-policia" class="project-link" target="_blank" rel="noopener noreferrer">
       <article class="project-card">
         <div class="project-top">
           <h3 class="project-name accent">
@@ -240,7 +240,7 @@
     </a>
 
     <!-- PROYECTO 5 — IA Local -->
-    <a href="https://github.com/MarcosCarbajoEchalecu/local-ai-image-pipeline" target="_blank" rel="noopener noreferrer" style="text-decoration:none;color:inherit;display:block;">
+    <a href="https://github.com/MarcosCarbajoEchalecu/local-ai-image-pipeline" class="project-link" target="_blank" rel="noopener noreferrer">
       <article class="project-card">
         <div class="project-top">
           <h3 class="project-name accent">
@@ -495,6 +495,20 @@
       applyLang(initialLang(), false);
     </script>
 
+    <script>
+      (function () {
+        var links = Array.prototype.slice.call(document.querySelectorAll('.nav-link'));
+        var items = links.map(function (a) { return { a: a, s: document.querySelector(a.getAttribute('href')) }; }).filter(function (x) { return x.s; });
+        function spy() {
+          var y = window.scrollY + 120, cur = null;
+          items.forEach(function (x) { if (x.s.offsetTop <= y && (!cur || x.s.offsetTop > cur.s.offsetTop)) cur = x; });
+          links.forEach(function (a) { a.classList.toggle('active', !!cur && cur.a === a); });
+        }
+        window.addEventListener('scroll', spy, { passive: true });
+        window.addEventListener('resize', spy);
+        spy();
+      })();
+    </script>
 
   </body>
 </html>
