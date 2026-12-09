@@ -755,6 +755,7 @@ box-shadow:
   padding-top: 5rem;
   padding-bottom: 5rem;
 }
+.stack .section-title { text-align: center; }
 .stack-grid {
   display: flex;
   flex-wrap: wrap;
