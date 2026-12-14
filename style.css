@@ -1079,3 +1079,10 @@ box-shadow:
   scale: 1.03;
   filter: drop-shadow(0 20px 40px rgba(0,0,0,0.4)) drop-shadow(0 0 28px var(--glow-accent)) brightness(1.08);
 }
+
+/* Hero en escritorio: redes y tarjeta más cerca del texto; avatar un poco más abajo */
+@media (min-width: 769px) {
+  .hero-body { align-items: flex-start; }
+  .hero-aside { padding-top: 48px; }
+  .hero-avatar { margin-top: 40px; }
+}
