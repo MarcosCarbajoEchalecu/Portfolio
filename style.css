@@ -1080,9 +1080,10 @@ box-shadow:
   filter: drop-shadow(0 20px 40px rgba(0,0,0,0.4)) drop-shadow(0 0 28px var(--glow-accent)) brightness(1.08);
 }
 
-/* Hero en escritorio: redes y tarjeta más cerca del texto; avatar un poco más abajo */
+/* Hero en escritorio: redes y tarjeta más cerca del texto; avatar algo más bajo; menos hueco hasta Experiencia */
 @media (min-width: 769px) {
+  .hero { padding-bottom: 32px; }
   .hero-body { align-items: flex-start; }
   .hero-aside { padding-top: 48px; }
-  .hero-avatar { margin-top: 40px; }
+  .hero-avatar { margin-top: 10px; }
 }
