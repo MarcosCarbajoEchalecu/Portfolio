@@ -367,6 +367,44 @@ main > section,
   outline-offset: 3px;
 }
 
+.hero-actions {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: var(--space-md);
+}
+
+.contact-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 52px;
+  padding: 0 1.35rem;
+  border-radius: var(--radius-md);
+  background: var(--custom-accent);
+  color: #1c1528;
+  font-weight: 700;
+  font-size: var(--text-sm);
+  letter-spacing: -0.01em;
+  line-height: 1;
+  white-space: nowrap;
+  border: 1px solid transparent;
+  transition:
+    background   var(--duration-mid) var(--ease),
+    box-shadow   var(--duration-mid) var(--ease),
+    transform    var(--duration-fast) var(--ease);
+}
+.contact-btn:hover {
+  background: #f0b45e;
+  box-shadow: 0 0 18px var(--glow-accent);
+  transform: translateY(-2px);
+}
+.contact-btn:focus-visible {
+  outline: 2px solid var(--custom-accent);
+  outline-offset: 3px;
+}
+
 .hero-card {
   background: var(--bg-card);
   border: 1px solid var(--border);
