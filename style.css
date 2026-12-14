@@ -1065,3 +1065,8 @@ box-shadow:
 @keyframes spin-border {
   to { --angle: 360deg; }
 }
+
+/* Separación entre tarjetas de Experiencia y Formación, igual que en Proyectos */
+.timeline .exp-card + .exp-card {
+  margin-top: var(--space-lg);
+}
