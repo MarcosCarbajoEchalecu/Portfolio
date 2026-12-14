@@ -1070,3 +1070,12 @@ box-shadow:
 .timeline .exp-card + .exp-card {
   margin-top: var(--space-lg);
 }
+
+/* Avatar: se resalta un poco al pasar el ratón (scale no choca con la animación float) */
+.avatar-img {
+  transition: filter 0.35s ease, scale 0.35s ease;
+}
+.avatar-img:hover {
+  scale: 1.03;
+  filter: drop-shadow(0 20px 40px rgba(0,0,0,0.4)) drop-shadow(0 0 28px var(--glow-accent)) brightness(1.08);
+}
